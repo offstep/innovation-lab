@@ -15,7 +15,7 @@ Construire un portefeuille d'idées et d'innovations pouvant être étudiées, p
 - À chaque session de conception significative, mettre à jour le journal de session et, si nécessaire, les fiches d'idées et décisions.
 - Les notes sur 20 doivent être sévères, argumentées et cohérentes avec la grille dans `skills/score-20/SKILL.md`.
 
-## Concept en cours : distributeur automatique connecté par QR fixe
+## Concept 1 — Distributeur automatique connecté par QR fixe
 
 ### Éléments proposés par l'utilisateur
 
@@ -25,21 +25,81 @@ Construire un portefeuille d'idées et d'innovations pouvant être étudiées, p
 - L'utilisateur a proposé des mécanismes de suivi physique du stock et de la distribution, notamment un poussoir mécanique, des capteurs de position et une détection du passage du produit.
 - L'utilisateur a exploré un système de trappes/clapets et une détection pour éviter que plusieurs produits ne passent.
 - L'utilisateur a questionné l'intérêt de protéger excessivement un produit déjà commandé mais non récupéré, estimant que son abandon peut être intentionnel et qu'une règle simple pourrait suffire.
-- L'utilisateur a ensuite proposé de changer le modèle économique/opérationnel : au lieu de « paiement puis livraison », adapter le parcours en « paiement à la livraison ».
-- L'échange n'a pas encore fixé précisément le mécanisme de ce paiement à la livraison. Ne pas présumer qu'il s'agit d'espèces, d'un paiement mobile hors ligne ou d'un terminal embarqué : demander à l'utilisateur de préciser son mécanisme.
+- L'utilisateur a ensuite proposé de changer le modèle opérationnel : au lieu de « paiement puis livraison », adapter le parcours en « paiement à la livraison ».
+- Le mécanisme exact de paiement à la livraison reste à clarifier. Ne pas présumer qu'il s'agit d'espèces, d'un paiement mobile hors ligne ou d'un terminal embarqué.
 
-### Problèmes et distinctions techniques à conserver
+### Distinctions techniques
 
 - Un QR fixe identifie la machine ou ouvre son parcours; il ne prouve pas à lui seul qu'un paiement a été effectué.
 - Un compteur de stock ou un capteur de position du poussoir ne prouve pas nécessairement qu'un produit a été effectivement délivré.
 - Un capteur de passage prouve le passage dans une zone donnée, pas forcément la récupération par le client.
 - Il faut distinguer abandon volontaire, panne mécanique, blocage de trappe et coupure d'alimentation avant de décider du remboursement ou de la remise en stock.
-- Le paiement électronique classique peut nécessiter une communication avec le prestataire pour obtenir une autorisation. Un distributeur hors ligne ne peut pas recevoir instantanément une confirmation serveur sans canal de communication ou protocole d'autorisation hors ligne adapté.
-- L'assistant a introduit le défi du paiement électronique pendant une coupure Internet, puis a mal suivi la réponse de l'utilisateur en mélangeant les architectures. L'utilisateur a explicitement signalé cette confusion. À l'avenir, reprendre exactement le modèle qu'il décrit avant d'évaluer sa faisabilité.
+- Un paiement électronique confirmé en temps réel par un prestataire nécessite un canal de communication; un scénario hors ligne exige un protocole spécifique et une gestion explicite du risque.
+
+## Concept 2 — Flux Grid (réseau mondial de distribution énergétique sans fil)
+
+### Origine et statut documentaire
+
+Le 28 décembre 2026, dans un défi visant à repenser la batterie, l'utilisateur a partagé un document conceptuel intitulé « Architecture du système Flux Grid ». Le texte fourni contient aussi des formulations à la deuxième personne (« ton idée ») et des passages d'explication qui semblent être un commentaire antérieur de l'assistant. Pour éviter une attribution erronée, le dépôt conserve les éléments comme **concept présenté par l'utilisateur dans cette session**, sans prétendre que chaque terme ou détail technique a été inventé par lui seul. Les contributions de l'assistant sont identifiées séparément dans le journal de session.
+
+### Architecture décrite dans le document présenté
+
+1. **SOURCE — production énergétique**
+   - Sources envisagées : solaire orbital, géothermie, énergie océanique et, à l'avenir, fusion nucléaire.
+   - Des « Flux Converters » convertiraient l'électricité produite en un mode de transmission appelé dans le concept « Fluxons / champ résonant ».
+
+2. **DIFFUSION — réseau mondial**
+   - Satellites « FluxNet », tours terrestres et relais atmosphériques (drones ou stations haute altitude).
+   - Une « nappe énergétique résonante » assurerait la diffusion.
+   - Une IA « FluxNet AI » ajusterait la distribution selon la demande, la météo et les anomalies.
+
+3. **RÉCEPTEUR — appareils compatibles**
+   - Nano-antennes et convertisseur résonant pour capter et convertir l'énergie.
+   - Micro-stockage de secours pour quelques minutes ou heures.
+   - Usages envisagés : téléphones, véhicules, drones et maisons.
+   - Identité d'appareil appelée « Flux ID ».
+
+4. **SÉCURITÉ**
+   - Authentification des appareils, quotas et plafonds de puissance.
+   - Surveillance de l'exposition biologique et coupure automatique en cas de dépassement des seuils.
+   - Détection d'anomalies, redondance et reroutage.
+   - Micro-réseaux locaux et stockage tampon pour les zones mortes ou les pannes.
+
+5. **Modèle économique**
+   - Fournisseur énergétique mondial avec abonnement, consommation ou accès premium.
+
+### Raisonnement et précisions de l'utilisateur
+
+- L'utilisateur explique que l'objectif est de supprimer ou réduire la dépendance aux batteries conventionnelles en alimentant les appareils depuis un réseau énergétique distribué.
+- Il compare explicitement le fonctionnement de Flux Grid à celui d'Internet.
+- À la question de préciser cette comparaison, l'utilisateur confirme qu'il imagine que chaque relais reçoit l'énergie puis la transmet au relais suivant jusqu'à l'appareil récepteur.
+- L'utilisateur ajoute une hypothèse de conception : si l'énergie devient abondante, les concepteurs pourraient créer des composants qui consomment beaucoup moins; selon son raisonnement, la rareté de l'énergie aurait historiquement incité à développer des appareils plus économes. Cette relation de causalité est une intuition à examiner, pas un fait démontré.
+- L'utilisateur indique que l'idée n'est pas entièrement démontrable techniquement à ce stade.
+
+### Analyses techniques de l'assistant — ne pas les attribuer à l'utilisateur
+
+- Certaines briques sont des domaines techniques existants : transmission d'énergie sans fil par induction, radiofréquences/micro-ondes ou laser, réseaux électriques intelligents et solaire spatial.
+- « Fluxons » et « champ résonant » ne sont pas, dans ce contexte, des entités physiques établies. Leur nature doit être définie ou remplacée par un mécanisme physique connu.
+- Un réseau de relais peut acheminer de l'énergie, mais chaque étape de conversion et de retransmission entraîne des pertes; les relais ne créent pas d'énergie par amplification.
+- Le bilan énergétique, la portée, la densité de puissance, la focalisation, l'efficacité de conversion et la sécurité biologique sont des obstacles majeurs.
+- L'analogie avec Internet peut être utile pour l'architecture distribuée, le routage, la redondance et la gestion des nœuds. Elle ne suffit pas à définir le mécanisme physique : les données et l'énergie ne se transportent pas de façon interchangeable.
+- Il reste à établir si une transmission à relais successifs serait plus efficace et plus pratique qu'une distribution électrique câblée ou que des liaisons sans fil directes.
+
+### Évaluation provisoire
+
+L'assistant a attribué **13/20** au concept tel que présenté dans cette session, avec la grille du skill Score-20. Cette note est une évaluation d'architecture conceptuelle, pas une validation scientifique ni une preuve de nouveauté. Les points forts relevés : architecture en quatre blocs, vision de réseau distribué, attention à la sécurité et aux pannes. Les faiblesses : mécanisme physique central non défini, bilan énergétique absent, performances et sécurité non démontrées. Cette note peut être révisée si le concept est précisé.
+
+### Questions ouvertes
+
+- Quel phénomène physique transporte l'énergie entre les relais ?
+- Les relais transmettent-ils directement l'énergie, la convertissent-ils à chaque étape, ou régénèrent-ils un signal énergétique ?
+- Comment le réseau limite-t-il les pertes à chaque saut ?
+- Quelle puissance doit arriver au récepteur, à quelle distance, avec quel rendement et quelle exposition ?
+- Les appareils moins énergivores sont-ils une condition préalable du concept ou une amélioration complémentaire ?
 
 ## État actuel
 
 - Dépôt : https://github.com/offstep/innovation-lab
-- Le dépôt était vide lors de son initialisation documentaire.
-- Première idée documentée : système de distributeur automatique à QR fixe et réflexion sur le paiement à la livraison.
-- Prochaine précision attendue : comment l'utilisateur conçoit exactement le paiement électronique « à la livraison » lorsque la machine n'a pas Internet.
+- Concepts documentés : distributeur automatique à QR fixe; Flux Grid.
+- Grille d'évaluation : `skills/score-20/SKILL.md`.
+- Les défis suivants sont lancés en conversation, mais ne doivent pas être consignés comme des idées de l'utilisateur tant qu'il n'a pas répondu.

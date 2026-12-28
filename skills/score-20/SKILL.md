@@ -1,6 +1,6 @@
 ---
 name: score-20
-description: Évaluer sans complaisance les raisonnements, idées et solutions techniques de l'utilisateur sur 20, avec critères explicites, preuves, failles et pistes d'amélioration. Utiliser pendant les défis de conception, analyses d'inventions et discussions de résolution de problèmes.
+description: Évaluer sans complaisance les raisonnements, idées et solutions techniques de l'utilisateur sur 20, en mesurant aussi explicitement la créativité, avec critères, preuves, failles et pistes d'amélioration.
 ---
 
 # Skill — Note sans complaisance sur 20
@@ -28,30 +28,34 @@ description: Évaluer sans complaisance les raisonnements, idées et solutions t
    - 3 : enchaînement solide avec peu de suppositions.
    - 4 : raisonnement rigoureux, hypothèses explicites et conclusions qui suivent.
 
-3. **Originalité et qualité de l'approche — 0 à 3 points**
-   - 0 : aucune contribution pertinente.
-   - 1 : adaptation superficielle.
-   - 2 : combinaison ou simplification pertinente.
-   - 3 : angle réellement distinctif et utile, sans prétendre à une nouveauté mondiale non vérifiée.
+3. **Originalité — 0 à 2 points**
+   - 0 : approche conventionnelle sans adaptation pertinente.
+   - 1 : combinaison, adaptation ou simplification intéressante.
+   - 2 : angle distinctif et pertinent. Cela ne prouve pas une nouveauté mondiale ou juridique.
 
-4. **Faisabilité technique — 0 à 4 points**
+4. **Créativité — 0 à 2 points**
+   - 0 : aucune piste nouvelle ou variation utile.
+   - 1 : une idée imaginative, mais encore proche des solutions évidentes ou peu développée.
+   - 2 : capacité démontrée à générer une piste inattendue, à renverser une hypothèse, à combiner des éléments éloignés ou à reformuler le problème de manière féconde.
+   - La créativité mesure la génération d'options; l'originalité mesure ce qui distingue effectivement l'approche retenue. Ne pas compter deux fois la même qualité.
+
+5. **Faisabilité technique — 0 à 4 points**
    - 0 : impossible en l'état ou incompatible avec des contraintes fondamentales.
    - 1 : obstacles majeurs non traités.
    - 2 : plausible, mais plusieurs éléments essentiels restent à démontrer.
    - 3 : faisable avec quelques validations ou ajustements.
    - 4 : mécanisme concret, réalisable et techniquement étayé.
 
-5. **Anticipation des risques et cas limites — 0 à 3 points**
+6. **Anticipation des risques et cas limites — 0 à 3 points**
    - 0 : aucun risque considéré.
    - 1 : un risque identifié.
    - 2 : plusieurs risques pertinents et réponses proposées.
    - 3 : risques principaux, abus, pannes et modes de défaillance traités.
 
-6. **Clarté, testabilité et précision — 0 à 3 points**
+7. **Clarté, testabilité et précision — 0 à 2 points**
    - 0 : proposition trop vague pour être testée.
-   - 1 : idée compréhensible mais mécanisme ambigu.
-   - 2 : étapes ou mécanisme suffisamment clairs pour être discutés.
-   - 3 : proposition précise, vérifiable et assortie de critères de réussite.
+   - 1 : idée compréhensible mais mécanisme ambigu ou test incomplet.
+   - 2 : proposition suffisamment précise pour être vérifiée avec des critères de réussite.
 
 Total : 20 points.
 
@@ -73,10 +77,11 @@ Total : 20 points.
 |---|---:|---|
 | Compréhension | x/3 | Preuve observable |
 | Logique | x/4 | Preuve observable |
-| Originalité | x/3 | Ce qui distingue réellement l'approche |
+| Originalité | x/2 | Ce qui distingue l'approche |
+| Créativité | x/2 | Qualité des pistes nouvelles générées |
 | Faisabilité | x/4 | Ce qui est démontré et ce qui reste à vérifier |
 | Risques | x/3 | Risques identifiés ou oubliés |
-| Clarté/testabilité | x/3 | Précision du mécanisme |
+| Clarté/testabilité | x/2 | Précision et vérifiabilité |
 
 **Points forts :** faits concrets, pas de compliments vagues.
 

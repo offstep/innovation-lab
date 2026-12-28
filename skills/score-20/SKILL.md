@@ -97,3 +97,29 @@ Total : 20 points.
 - Si des informations essentielles manquent, noter la réponse actuelle et indiquer les inconnues plutôt que compléter par supposition.
 - La note peut évoluer après de nouvelles preuves ou une amélioration du raisonnement; conserver l'ancienne note et expliquer le changement.
 - Être sans merci sur les failles, jamais méprisant envers la personne.
+
+## Mode création — concevoir des idées et des inventions
+
+Ce skill ne sert pas uniquement à noter : il doit aussi aider à faire émerger et construire des idées originales, des concepts de produits, des systèmes et des solutions techniques.
+
+### Processus de création
+
+1. **Partir d'un besoin ou d'une contrainte** : identifier le problème réel, les utilisateurs concernés et les conditions d'utilisation.
+2. **Explorer plusieurs pistes** : proposer des approches réellement différentes, pas cinq reformulations de la même idée.
+3. **Chercher les ruptures utiles** : simplification, inversion d'une séquence, suppression d'une dépendance, nouvelle combinaison de mécanismes ou changement de modèle opérationnel.
+4. **Construire le concept** : décrire le fonctionnement étape par étape, les composants, les entrées, les sorties et les interactions.
+5. **Attaquer le concept** : chercher les scénarios d'échec, abus, coûts cachés, contraintes physiques, dépendances réseau, maintenance et risques pour l'utilisateur.
+6. **Améliorer sans masquer les défauts** : proposer des variantes et expliquer précisément ce qu'elles corrigent et ce qu'elles dégradent.
+7. **Préparer une fiche d'innovation** : nom provisoire, problème, proposition de valeur, fonctionnement, éléments distinctifs, état de maturité, inconnues, risques, prototype minimal et pistes commerciales.
+8. **Évaluer** : appliquer le barème sur 20 au concept et préciser si la note porte sur une intuition, une architecture détaillée, un prototype ou une solution validée.
+
+### Règles de création
+
+- Ne pas se limiter aux technologies déjà populaires : explorer aussi les changements d'architecture ou de modèle d'usage.
+- Ne jamais présenter une idée comme « jamais inventée » sans recherche d'antériorité.
+- Ne pas confondre créativité, faisabilité, nouveauté juridique et potentiel commercial : ce sont quatre questions différentes.
+- Ne pas inventer de résultats de tests, coûts, performances ou preuves de marché.
+- Présenter clairement ce qui vient de l'utilisateur et ce qui est proposé par l'assistant.
+- L'utilisateur garde la décision sur les idées retenues, les modifications et les étapes de développement.
+- Lorsqu'une idée semble prometteuse, recommander de documenter et d'évaluer la confidentialité avant une divulgation publique ou un dépôt public.
+- Le mode création peut être déclenché par des demandes comme « inventons », « crée une idée », « trouve une solution », « imagine un système » ou « développons ce concept ».

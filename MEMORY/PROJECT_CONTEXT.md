@@ -103,3 +103,19 @@ L'assistant a attribué **13/20** au concept tel que présenté dans cette sessi
 - Concepts documentés : distributeur automatique à QR fixe; Flux Grid.
 - Grille d'évaluation : `skills/score-20/SKILL.md`.
 - Les défis suivants sont lancés en conversation, mais ne doivent pas être consignés comme des idées de l'utilisateur tant qu'il n'a pas répondu.
+
+
+## Concept — Afroa : conservation et valorisation anti-gaspillage (28 décembre 2026)
+
+- Nouveau défi exploré après les défis précédents; ne pas lui attribuer un numéro chronologique sans confirmation.
+- L'utilisateur propose des chambres froides collectives directement dans les marchés, avec paiement à la nuit et selon l'espace utilisé.
+- L'entreprise serait un tiers de confiance : réception, contrôle de l'état des produits, traçabilité et publication des offres anti-gaspillage. Les vendeurs ne publieraient pas eux-mêmes ces offres afin de limiter les déclarations trompeuses et les litiges.
+- Le marché serait physique et numérique, avec retrait sur place et livraison.
+- Clientèle visée : ménages, restaurants, hôtels, vendeuses de cuisine et PME.
+- L'utilisateur a identifié le risque de cannibalisation : des promotions quotidiennes pourraient détourner les clients des produits frais au prix normal. Il a aussi remarqué que les plafonds d'achat individuels peuvent être contournés par des achats groupés.
+- L'utilisateur propose une activité de transformation sous la marque **Afroa** : purée de tomates, mélanges tomates-oignons et autres condiments, plusieurs recettes nature ou assaisonnées. Son intention est de privilégier les ingrédients naturels et d'éviter les conservateurs artificiels et additifs inutiles.
+- L'utilisateur a précisé que l'emballage devrait pouvoir être chauffé au bain-marie, sans transvaser le produit. Aucun matériau ni procédé final n'est choisi.
+- Points de sécurité : les produits pourris/impropres sont rejetés; écraser et faire bouillir ne suffit pas à garantir la conservation ambiante; recette, pH, traitement thermique et emballage doivent être validés par un spécialiste.
+- Une première simulation économique a été produite, mais ses chiffres sont purement hypothétiques et ne constituent ni étude de marché, ni devis, ni preuve de rentabilité. La structure des coûts doit être recalculée en distinguant charges fixes et variables. La note Score-20 n'a pas encore été attribuée, à la demande de l'utilisateur qui veut d'abord examiner la rentabilité.
+- Détails et hypothèses dans le journal de session du 28 décembre 2026; fiche dans IDEAS/AFROA-ecosysteme-anti-gaspillage.md.
+- Le dépôt étant public, ne pas ajouter de recettes, proportions, paramètres industriels ou savoir-faire confidentiels sans attirer l'attention sur la confidentialité et la propriété intellectuelle.

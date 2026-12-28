@@ -119,3 +119,16 @@ L'assistant a attribué **13/20** au concept tel que présenté dans cette sessi
 - Une première simulation économique a été produite, mais ses chiffres sont purement hypothétiques et ne constituent ni étude de marché, ni devis, ni preuve de rentabilité. La structure des coûts doit être recalculée en distinguant charges fixes et variables. La note Score-20 n'a pas encore été attribuée, à la demande de l'utilisateur qui veut d'abord examiner la rentabilité.
 - Détails et hypothèses dans le journal de session du 28 décembre 2026; fiche dans IDEAS/AFROA-ecosysteme-anti-gaspillage.md.
 - Le dépôt étant public, ne pas ajouter de recettes, proportions, paramètres industriels ou savoir-faire confidentiels sans attirer l'attention sur la confidentialité et la propriété intellectuelle.
+
+
+## Défi — Objets perdus, routines et mémoire contextuelle (28 décembre 2026)
+
+- L'utilisateur a remis en question l'idée d'équiper systématiquement les objets d'un GPS/Bluetooth : coûts, encombrement, alimentation, compatibilité, adoption par les fabricants et dépendance au téléphone.
+- Il a aussi critiqué les rangements imposés (porte-clés, porte-lunettes, station à l'entrée), car ils supposent une habitude que l'utilisateur peut ne pas adopter.
+- L'utilisateur a proposé un rappel contextuel à l'arrivée au domicile pour rappeler de déposer un objet fréquemment oublié, puis a développé l'idée que les habitudes doivent être adaptées à chaque personne.
+- Exemples donnés par l'utilisateur : préparer la veille vêtements et accessoires; garder les lunettes dans la mallette ou à l'endroit d'usage; conserver des objets de remplacement selon les lieux; utiliser une télécommande mobile ou dupliquée lorsque compatible.
+- L'utilisateur a évoqué une mémoire auxiliaire cerveau-machine, en référence à Elon Musk. Correction : Starlink est le réseau Internet par satellites; Neuralink est l'entreprise d'interface cerveau-machine visée. Une extension de mémoire capable de restituer directement où un objet a été déposé reste spéculative et n'est pas une capacité démontrée de Neuralink.
+- Conclusion de conception : avant de créer un nouveau produit, vérifier si une routine personnalisée ou une solution de substitution existante résout déjà suffisamment le problème. Un problème observable ne justifie pas automatiquement un nouvel équipement.
+- Limites : aucun sondage, prototype ou test utilisateur n'a été réalisé; les exemples ne prouvent pas que ces habitudes fonctionnent pour tous. L'affirmation « 99 % » évoquée dans la conversation n'est pas une statistique vérifiée.
+- Note finale annoncée : **18,5/20** pour le raisonnement de cette session, après réévaluation depuis 17/20. La note valorise surtout l'analyse critique et la remise en question du besoin de produit; elle ne constitue pas une validation technique, commerciale ou scientifique.
+- Détails : `SESSIONS/2026-12-28-objets-perdus-et-memoire-contextuelle.md`; fiche : `IDEAS/objets-perdus-routines-et-memoire-contextuelle.md`.
